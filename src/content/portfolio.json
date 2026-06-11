@@ -1,0 +1,199 @@
+{
+  "profile": {
+    "name": "Abdullah Ishaq",
+    "shortName": "Abdullah",
+    "brandInitials": "AI",
+    "role": "AI/ML Engineer & Scientist",
+    "birthDate": "2011-03-20",
+    "availability": "Available for collaboration",
+    "heroDescription": "AI/ML engineer and scientist who builds native applications, designs game mechanics, and optimizes every layer of the stack from backend to bare metal.",
+    "stats": {
+      "techStacks": "6+",
+      "codingYears": 3
+    },
+    "links": {
+      "github": "https://github.com/Zenvire",
+      "email": "mailto:abdullahishaq0264@gmail.com"
+    }
+  },
+  "sections": {
+    "approach": {
+      "eyebrow": "Overview",
+      "title": "Research",
+      "highlight": "Approach",
+      "lead": "I am a self taught software engineer who builds across the full stack. From native desktop applications and game engines to backend systems and performance optimization, I architect solutions that are fast, reliable, and cleanly structured."
+    },
+    "skills": {
+      "eyebrow": "Capabilities",
+      "title": "Expertise &",
+      "highlight": "Tech Stack",
+      "lead": "Skills refined for building native applications, web systems, game engines, and high-performance software."
+    },
+    "projects": {
+      "eyebrow": "Deployments",
+      "title": "Featured",
+      "highlight": "Projects",
+      "lead": "A look at software projects, game engines, and system optimization tools built for real world impact."
+    },
+    "certificates": {
+      "eyebrow": "Milestones",
+      "title": "Certificates &",
+      "highlight": "Achievements",
+      "lead": "Verified academic credentials and specialized training in computer science and programming."
+    },
+    "contact": {
+      "eyebrow": "Data Link",
+      "title": "Connect",
+      "highlight": "Directly",
+      "lead": "Open to software collaborations, game development projects, and technical discussions."
+    }
+  },
+  "focusTags": [
+    "Python Development",
+    "Web Engineering",
+    "Game Architecture",
+    "Minecraft Plugin/Mods",
+    "System Optimization"
+  ],
+  "skills": [
+    {
+      "icon": "ri-code-s-slash-line",
+      "title": "Python Development",
+      "meta": "PySide6 · LiveKit Core · AI Infrastructure",
+      "items": [
+        "Native desktop programs structured around rapid asynchronous frameworks",
+        "Seamless bidirectional live data streaming voice assistants",
+        "Polished client management tools using background worker threads",
+        "Clean application architectures decoupling core logic from view layers"
+      ]
+    },
+    {
+      "icon": "ri-global-line",
+      "title": "Web Engineering",
+      "meta": "HTML5 · CSS Architecture · React",
+      "items": [
+        "High-efficiency components utilizing hardware accelerated layouts",
+        "Accessible layouts engineered with cross-browser reliability in mind",
+        "Clean state handling and smooth motion scripting structures",
+        "Minifying bundle overhead to eliminate blocking asset loads"
+      ]
+    },
+    {
+      "icon": "ri-gamepad-line",
+      "title": "Game Architecture",
+      "meta": "C# · Unity Engine · Mechanics Design",
+      "items": [
+        "Arson: a custom physics platformer focusing on responsive controls",
+        "Extending editing tools to automate level creation pipelines",
+        "Profiling CPU execution pipelines to fix hidden rendering slowdowns",
+        "Refining coordinate calculations for smooth spatial interaction loops"
+      ]
+    },
+    {
+      "icon": "ri-puzzle-line",
+      "title": "Minecraft Plugin/Mods",
+      "meta": "Java · Spigot · Bukkit · Forge",
+      "items": [
+        "Custom plugin architecture with event-driven command systems",
+        "Server-side optimization for multiplayer environments",
+        "Mod integration with custom resource handling and data packs",
+        "Player economy and permission system implementations"
+      ]
+    },
+    {
+      "icon": "ri-computer-line",
+      "title": "Native App Development",
+      "meta": "WinUI 3 · .NET MAUI · C#",
+      "items": [
+        "Building direct desktop clients with native window layouts",
+        "Fast UI thread event systems mapping to property models",
+        "Resource-mindful memory handling avoiding severe runtime collection spikes",
+        "Cross-platform core layouts ensuring scalable desktop solutions"
+      ]
+    },
+    {
+      "icon": "ri-settings-3-line",
+      "title": "System Optimization",
+      "meta": "Registry Tuning · Latency Optimization",
+      "items": [
+        "Adjusting resource handler allocations to minimize background delays",
+        "Configuring internal thread priority states for heavy processing loads",
+        "Isolating telemetry and process overhead to maximize hardware output",
+        "Custom game environment setups eliminating stutter bugs"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "icon": "ri-robot-2-line",
+      "title": "Conversational Core Assistant",
+      "meta": "Python, LiveKit, Voice AI",
+      "description": "A voice activated controller that connects cloud language pipelines to local execution hooks for continuous command streaming and intelligent automation.",
+      "tags": ["AI Systems", "Real Time", "Voice Automation"],
+      "link": "https://github.com/Zenvire"
+    },
+    {
+      "icon": "ri-gamepad-line",
+      "title": "Arson Gameplay Space",
+      "meta": "Unity, C#, Physics Design",
+      "description": "A 3D movement focused platformer that handles dynamic friction and rigid mechanics smoothly across low end computer setups.",
+      "tags": ["Game Dev", "3D Physics", "Optimization"],
+      "link": "https://github.com/Zenvire"
+    },
+    {
+      "icon": "ri-flashlight-line",
+      "title": "Astreis PC Optimizer",
+      "meta": "Python, Native Scripting, System Tuning",
+      "description": "A comprehensive hardware optimization pipeline that lowers system latency and boosts frame performance by up to 250% through automated registry refinement and task prioritization.",
+      "tags": ["Systems", "Low Latency", "Optimization"],
+      "link": "https://github.com/Zenvire"
+    }
+  ],
+  "certificates": [
+    {
+      "icon": "ri-graduation-cap-line",
+      "title": "CS50 Introduction to Computer Science",
+      "meta": "Harvard University, 2026",
+      "description": "Comprehensive foundation in computer science covering algorithms, data structures, memory management, and web development. Completed all problem sets and a final project.",
+      "link": "#"
+    },
+    {
+      "icon": "ri-graduation-cap-line",
+      "title": "CS50 Introduction to Programming with Python",
+      "meta": "Harvard University, 2026",
+      "description": "In depth Python programming course covering functions, conditionals, loops, file I/O, libraries, and object oriented programming. Built multiple real world applications.",
+      "link": "#"
+    }
+  ],
+  "contacts": [
+    {
+      "icon": "ri-github-fill",
+      "label": "GitHub",
+      "value": "@Zenvire",
+      "href": "https://github.com/Zenvire"
+    },
+    {
+      "icon": "ri-mail-line",
+      "label": "Email",
+      "value": "abdullahishaq0264@gmail.com",
+      "href": "mailto:abdullahishaq0264@gmail.com"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "ri-rocket-line",
+      "title": "Architecture First",
+      "description": "I design clean, decoupled system architectures before writing a single line of code, ensuring every project scales smoothly from prototype to production."
+    },
+    {
+      "icon": "ri-flashlight-line",
+      "title": "Performance Obsessed",
+      "description": "Profiling, benchmarking, and optimizing every layer from CPU pipelines to memory allocation to squeeze maximum output from the underlying hardware."
+    },
+    {
+      "icon": "ri-stack-line",
+      "title": "Full Stack Coverage",
+      "description": "Building across the entire spectrum: native desktop apps, web frontends, game engines, backend services, and low-level system tuning."
+    }
+  ]
+}

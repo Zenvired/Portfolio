@@ -1,0 +1,150 @@
+{
+  "focusTags": [
+    "Python Systems",
+    "Web Engineering",
+    "Game Architecture",
+    "Minecraft Plugins",
+    "Performance Tuning"
+  ],
+  "skills": [
+    {
+      "icon": "ri-code-s-slash-line",
+      "title": "Python Systems",
+      "meta": "PySide6 · LiveKit · Async Workers · Automation",
+      "items": [
+        "Builds desktop tools with clean worker-thread architecture and responsive UI flows",
+        "Connects voice AI pipelines to local execution hooks for real-time command handling",
+        "Separates application core, services, and interface layers for maintainable growth",
+        "Designs automation utilities that stay fast under repeated background operations"
+      ]
+    },
+    {
+      "icon": "ri-global-line",
+      "title": "Web Engineering",
+      "meta": "React · TypeScript · CSS Systems · Motion",
+      "items": [
+        "Creates polished responsive interfaces with structured component boundaries",
+        "Uses layered gradients, glass surfaces, and purposeful animation without layout bloat",
+        "Keeps page sections editable through content files instead of hardcoded text",
+        "Optimizes visual density so desktop and mobile both feel intentional"
+      ]
+    },
+    {
+      "icon": "ri-gamepad-line",
+      "title": "Game Architecture",
+      "meta": "Unity · C# · Physics · Mechanics Design",
+      "items": [
+        "Designs movement systems around feel, friction, camera response, and input timing",
+        "Builds gameplay prototypes with reusable mechanics instead of one-off scripts",
+        "Profiles CPU/render bottlenecks to keep scenes smooth on weaker machines",
+        "Improves level tooling and spatial calculations for faster iteration"
+      ]
+    },
+    {
+      "icon": "ri-puzzle-line",
+      "title": "Minecraft Plugins",
+      "meta": "Java · Spigot · Bukkit · Forge",
+      "items": [
+        "Creates event-driven plugin systems with commands, permissions, and modular features",
+        "Tunes server-side logic to reduce multiplayer lag and avoid heavy tick usage",
+        "Integrates resource/data workflows for custom gameplay experiences",
+        "Builds economy, progression, and admin tooling for long-running servers"
+      ]
+    },
+    {
+      "icon": "ri-computer-line",
+      "title": "Native Apps",
+      "meta": "WinUI 3 · .NET MAUI · C# · Desktop UX",
+      "items": [
+        "Builds direct desktop clients with predictable layouts and native interaction patterns",
+        "Maps UI events to property models without coupling views to business logic",
+        "Keeps memory pressure low during repeated operations and background processing",
+        "Shares core application logic across desktop-oriented surfaces"
+      ]
+    },
+    {
+      "icon": "ri-settings-3-line",
+      "title": "Performance Tuning",
+      "meta": "Latency · Registry · Process Priority · Profiling",
+      "items": [
+        "Identifies process overhead, telemetry noise, and background delays that hurt responsiveness",
+        "Tunes system/game environments for lower latency and smoother frame delivery",
+        "Benchmarks changes before treating optimization claims as real",
+        "Balances aggressive tuning with stability so systems remain usable"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "icon": "ri-robot-2-line",
+      "title": "Conversational Core Assistant",
+      "meta": "Python · LiveKit · Voice AI · Local Automation",
+      "description": "A voice-first assistant architecture that bridges cloud language pipelines with local execution tools, streaming commands continuously while keeping automation hooks modular and replaceable.",
+      "tags": ["Voice AI", "Realtime", "Automation"],
+      "link": "https://github.com/Zenvire"
+    },
+    {
+      "icon": "ri-gamepad-line",
+      "title": "Arson Gameplay Space",
+      "meta": "Unity · C# · Physics Controller",
+      "description": "A movement-focused 3D platformer prototype built around friction, momentum, and reliable controller feel, with performance-conscious scene structure for low-end computers.",
+      "tags": ["Game Dev", "Physics", "Controller Feel"],
+      "link": "https://github.com/Zenvire"
+    },
+    {
+      "icon": "ri-flashlight-line",
+      "title": "Astreis PC Optimizer",
+      "meta": "Python · Native Scripting · System Tuning",
+      "description": "A system optimization pipeline that targets latency, process priority, and background overhead through repeatable tuning profiles rather than random tweaks.",
+      "tags": ["Systems", "Latency", "Optimization"],
+      "link": "https://github.com/Zenvire"
+    }
+  ],
+  "certificates": [
+    {
+      "icon": "ri-graduation-cap-line",
+      "title": "CS50 Introduction to Computer Science",
+      "meta": "Harvard University · 2026",
+      "description": "Computer science foundations covering algorithms, data structures, memory, C, Python, SQL, and web programming through practical problem sets and a final project.",
+      "link": "#"
+    },
+    {
+      "icon": "ri-graduation-cap-line",
+      "title": "CS50 Introduction to Programming with Python",
+      "meta": "Harvard University · 2026",
+      "description": "Python programming fundamentals including functions, conditionals, loops, files, libraries, testing, and object-oriented design through real application exercises.",
+      "link": "#"
+    }
+  ],
+  "contacts": [
+    {
+      "icon": "ri-github-fill",
+      "label": "GitHub",
+      "value": "@Zenvire",
+      "href": "https://github.com/Zenvire"
+    },
+    {
+      "icon": "ri-mail-line",
+      "label": "Email",
+      "value": "abdullahishaq0264@gmail.com",
+      "href": "mailto:abdullahishaq0264@gmail.com"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "ri-rocket-line",
+      "title": "Architecture First",
+      "description": "Plans the shape of a system before implementation: data flow, boundaries, failure points, and how each layer can evolve without becoming tangled."
+    },
+    {
+      "icon": "ri-flashlight-line",
+      "title": "Performance Obsessed",
+      "description": "Uses profiling, benchmarks, and practical constraints to improve speed where it matters instead of guessing at optimizations."
+    },
+    {
+      "icon": "ri-stack-line",
+      "title": "Full Stack Coverage",
+      "description": "Moves across web interfaces, desktop apps, game systems, backend services, and low-level tuning with one consistent engineering mindset."
+    }
+  ]
+}
